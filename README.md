@@ -35,7 +35,7 @@ Bedrock is a WordPress boilerplate for developers that want to manage their proj
 - Dependency management with [Composer](https://getcomposer.org)
   - [`roots/wordpress`](https://wp-packages.org/wordpress-core) package for WordPress core
   - [WP Packages](https://wp-packages.org/) repository for WordPress plugins and themes
-- Easy WordPress configuration with environment specific files
+- WordPress configuration and environment overrides in [`config.php`](config.php)
 - Environment variables with [Dotenv](https://github.com/vlucas/phpdotenv)
 - Autoloader for mu-plugins (use regular plugins as mu-plugins)
 
