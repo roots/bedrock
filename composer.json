@@ -33,12 +33,10 @@
   "require": {
     "php": ">=8.3",
     "composer/installers": "^2.0",
-    "oscarotero/env": "^2.0",
-    "roots/bedrock-autoloader": "^1.0",
-    "roots/bedrock-disallow-indexing": "^2.0",
+    "roots/bedrock-autoloader": "dev-master",
+    "roots/bedrock-disallow-indexing": "^2.1",
     "roots/wordpress": "7.2",
-    "roots/wp-config": "^1.0",
-    "vlucas/phpdotenv": "^5.0",
+    "roots/wp-config": "dev-master",
     "wp-theme/ipsum": "^1.0"
   },
   "require-dev": {
@@ -59,17 +57,17 @@
   "prefer-stable": true,
   "extra": {
     "installer-paths": {
-      "web/app/mu-plugins/{$name}/": [
+      "public/mu-plugins/{$name}/": [
         "type:wordpress-muplugin"
       ],
-      "web/app/plugins/{$name}/": [
+      "public/plugins/{$name}/": [
         "type:wordpress-plugin"
       ],
-      "web/app/themes/{$name}/": [
+      "public/themes/{$name}/": [
         "type:wordpress-theme"
       ]
     },
-    "wordpress-install-dir": "web/wp"
+    "wordpress-install-dir": "public/wp"
   },
   "scripts": {
     "lint": "pint --test",
